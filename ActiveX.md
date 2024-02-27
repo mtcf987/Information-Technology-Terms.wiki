@@ -1,0 +1,1 @@
+A technology from Microsoft which links desktop applications to the internet/web. Using ActiveX tools, interactive web content can be created. For example: In addition to viewing Word and Excel documents from within a browser, additional functionality such as animation, credit card transactions, or spreadsheet calculations.
