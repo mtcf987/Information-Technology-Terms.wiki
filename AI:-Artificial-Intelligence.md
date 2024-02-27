@@ -1,0 +1,3 @@
+"Artificial intelligence (AI) is the intelligence of [machines](https://en.wikipedia.org/wiki/Machine) or [software](https://en.wikipedia.org/wiki/Software), as opposed to the intelligence of living beings, primarily [of humans](https://en.wikipedia.org/wiki/Human_intelligence). It is a [field of study](https://en.wikipedia.org/wiki/Field_of_study) in [computer science](https://en.wikipedia.org/wiki/Computer_science) that develops and studies intelligent machines. Such machines may be called AIs."
+
+https://en.wikipedia.org/wiki/Artificial_intelligence
