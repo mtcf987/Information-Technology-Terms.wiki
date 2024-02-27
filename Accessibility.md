@@ -1,0 +1,1 @@
+The process of designing and developing websites and other forms of technology that can be navigated and understood by all people, including those with visual, hearing, motor, or cognitive impairments. This type of design can also benefit people with older/slower software and hardware.
