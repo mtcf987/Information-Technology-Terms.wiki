@@ -1,0 +1,1 @@
+Archive sites where Internet users can log in and download files and programs without a special username/password. The user can enter **anonymous** as a username and your e-mail address as a password.
