@@ -1,6 +1,6 @@
 Welcome to the Information-Technology-Terms wiki!
 
-Vocabulary lists, definitions, examples used within the expansive field of IT.
+A personal compilation of vocabulary lists, definitions, examples used within the expansive field of IT; not exhaustive.
 
 Resources: 
 1. https://www.dataprise.com/it-glossary/
