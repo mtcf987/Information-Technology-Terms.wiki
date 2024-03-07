@@ -1,0 +1,1 @@
+A program capable of running on any computer no matter the OS (operating system).
